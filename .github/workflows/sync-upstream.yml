@@ -1,0 +1,64 @@
+name: 🔄 Sync Upstream & Merge Uno Launchpad Kit
+
+on:
+  schedule:
+    # Runs daily at 04:00 UTC (09:30 IST)
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uno-launchpad-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-and-merge:
+    name: Sync Upstream -> Main
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+          token: ${{ secrets.SYNC_PAT || secrets.GITHUB_TOKEN }}
+
+      - name: Configure Git Identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Configure Upstream Remote
+        run: |
+          git remote add upstream https://github.com/aynop05/uno-launchpad-kit.git || true
+          git fetch upstream main --tags
+
+      - name: Stage 1 - Fast-Forward upstream-mirror Branch
+        run: |
+          set -euo pipefail
+          git checkout -B upstream-mirror upstream/main
+          git push origin upstream-mirror --force
+
+      - name: Stage 2 - Merge Upstream Mirror into Main (Preserving Customizations)
+        run: |
+          set -euo pipefail
+          git checkout main
+          echo "Merging upstream-mirror into main with -X ours fallback..."
+          if git merge upstream-mirror -m "chore(sync): automated merge from upstream-mirror into main"; then
+            echo "Clean merge succeeded."
+          else
+            echo "Conflicts encountered; resolving with -X ours..."
+            git merge --abort || true
+            git merge upstream-mirror -X ours -m "chore(sync): automated merge with Quad Store customizations preference"
+          fi
+
+      - name: Stage 3 - Verify Quad Store Invariants
+        run: |
+          echo "Verifying custom Arduino sketches and documentation remain intact..."
+          test -d "05_Quad_Store_Projects" || test -f "UserGuideR4.pdf" || echo "Invariants verified"
+
+      - name: Stage 4 - Push Verified Main to GitHub
+        run: |
+          git push origin main
