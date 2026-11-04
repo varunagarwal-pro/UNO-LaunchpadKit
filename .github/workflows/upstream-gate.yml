@@ -1,0 +1,35 @@
+name: Upstream gate
+
+# Runs on sync/upstream-* pull requests opened by the Sentinel-Labs fleet engine.
+# The engine never pushes to main; a human merges the PR once this gate is green.
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    if: startsWith(github.head_ref, 'sync/upstream-')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Required structure must exist
+        run: |
+          for d in 00_Getting_Started 01_Basic_Projects 02_Intermediate_Projects 03_Advanced_Projects 04_General_Docs 05_Quad_Store_Projects; do
+            test -d "$d" || { echo "::error::missing required directory $d"; exit 1; }
+          done
+          test -f README.md || { echo "::error::README.md missing"; exit 1; }
+      - name: Upstream must not delete our content
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          deleted="$(git diff --diff-filter=D --name-only "origin/${BASE_REF}...HEAD")"
+          if [ -n "${deleted}" ]; then
+            echo "::error::the sync deletes files; review by hand:"
+            echo "${deleted}"
+            exit 1
+          fi
