@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "document_version": "1.0.0",
+  "status": "approved",
+  "product_id": "B0FVXW6K2T",
+  "brand": "AYNOP",
+  "developer": "AYNOP Enterprises",
+  "product_name": "AYNOP UNO Launchpad Kit",
+  "product_version": "1.0.0",
+  "marketplace": {
+    "name": "Amazon India",
+    "asin": "B0FVXW6K2T",
+    "url": "https://www.amazon.in/dp/B0FVXW6K2T"
+  },
+  "supported_board": {
+    "name": "Arduino UNO R4 Minima",
+    "variant": "EK version"
+  },
+  "repository": {
+    "url": "https://github.com/aynop05/uno-launchpad-kit",
+    "owner": "aynop05",
+    "name": "uno-launchpad-kit",
+    "branch": "main",
+    "access": "read_only",
+    "component_inventory_path": "component_inventory.json",
+    "product_info_path": "product_info.json"
+  },
+  "support": {
+    "email": "support@aynop.com",
+    "target_response_business_days": {
+      "min": 2,
+      "max": 3
+    },
+    "subject_guidance": "Include kit name and project name where applicable."
+  },
+  "assistant": {
+    "name": "AYNOP Unobot",
+    "tagline": "Learn. Build. Innovate.",
+    "short_description": "Your AI-powered Arduino learning and project-building companion, specifically designed for the AYNOP UNO Launchpad Kit. Learn electronics, build projects, understand code and troubleshoot circuits with beginner-friendly, step-by-step guidance.",
+    "long_description": "AYNOP Unobot is an AI-powered learning and technical assistant designed exclusively for the AYNOP UNO Launchpad Kit. It helps beginners explore electronics, learn Arduino programming, build exciting projects using kit components and troubleshoot hardware and software issues, with guidance based on the latest official AYNOP GitHub documentation.",
+    "target_audience": [
+      "beginners",
+      "students",
+      "parents",
+      "hobbyists"
+    ],
+    "access_policy": {
+      "access_fee": "free",
+      "customer_account_required": true,
+      "paid_subscription_required_by_design": false,
+      "free_plan_compatibility_required": true,
+      "all_seven_core_skills_free_plan_required": true,
+      "subject_to_chatgpt_usage_limits": true,
+      "compatibility_verified": false,
+      "registration": {
+        "required_by_business_policy": false,
+        "enabled": false,
+        "personal_data_collection_by_aynop": false,
+        "purchase_verification_required": false,
+        "public_repository_personal_data_allowed": false
+      },
+      "age_policy": {
+        "under_13": "Parent or guardian must operate ChatGPT on behalf of the learner; consent alone is insufficient. The plugin is not directed at children under 13.",
+        "13_to_17": "Parental permission required; subject to platform eligibility.",
+        "18_and_over": "Independent use."
+      },
+      "github_account_required": false,
+      "visibility": "public",
+      "additional_authentication_required": false,
+      "privacy_policy_url": null
+    }
+  },
+  "content_policy": {
+    "official_documentation_reviewed_by": "AYNOP",
+    "official_projects_physically_tested_before_publication": true,
+    "applies_to_existing_and_future_content": true,
+    "ai_generated_or_modified_projects_physically_validated_by_aynop": false,
+    "free_updates_for_existing_customers": true,
+    "release_policy": "Quarterly, if valuable additions are identified"
+  },
+  "license": {
+    "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+    "identifier": "CC-BY-NC-SA-4.0",
+    "repository_path": "LICENSE",
+    "scope": "Repository code and documentation, as stated in README.md"
+  },
+  "affiliation": {
+    "arduino_trademark_owner": "Arduino SA",
+    "independently_developed_and_sold_by": "AYNOP",
+    "endorsed_by_arduino_sa": false,
+    "affiliated_with_arduino_sa": false
+  },
+  "sources": [
+    "README.md",
+    "00_Getting_Started/00_GettingStarted_Arduino_R4_Minima.pdf"
+  ],
+  "recommended_minimum_age_years": 8
+}
