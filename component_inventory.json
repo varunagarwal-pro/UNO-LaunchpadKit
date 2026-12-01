@@ -1,0 +1,642 @@
+{
+  "schema_version": "1.0.0",
+  "document_version": "1.0.0",
+  "status": "approved",
+  "product_id": "B0FVXW6K2T",
+  "product_name": "AYNOP UNO Launchpad Kit",
+  "sources": {
+    "inventory": "AYNOP UNO Launchpad Kit component list and product owner specifications",
+    "technical_reference": "Official AYNOP UNO Launchpad Kit repository documentation",
+    "snapshot_commit": "81a78693ad67dda5e5c9973dd645104624e773c3"
+  },
+  "interpretation_rules": [
+    "null means unconfirmed, not zero or absent.",
+    "Project documentation quantities are not package quantities.",
+    "Do not infer electrical ratings from photographs or model names alone.",
+    "Check quantities, pinouts, current limits and supply requirements before recommending a circuit.",
+    "Items not listed are not confirmed as included."
+  ],
+  "components": [
+    {
+      "component_id": "C001",
+      "name": "Arduino UNO R4 Minima – EK",
+      "category": "microcontroller",
+      "model": "UNO R4 Minima (EK version)",
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "operating_voltage_v": 5,
+        "clock_mhz": 48,
+        "flash_kb": 256,
+        "sram_kb": 32,
+        "eeprom_kb": 8,
+        "usb_interface": "USB Type-C",
+        "microcontroller_architecture": "Arm Cortex-M4"
+      },
+      "documentation_paths": [
+        "00_Getting_Started/00_GettingStarted_Arduino_R4_Minima.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C002",
+      "name": "USB Type-C cable",
+      "category": "connectivity",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [
+        "00_Getting_Started/00_GettingStarted_Arduino_R4_Minima.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C003",
+      "name": "16×2 LCD (I2C interface)",
+      "category": "display",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "columns": 16,
+        "rows": 2,
+        "interface": "I2C",
+        "i2c_address": null,
+        "possible_i2c_addresses": [
+          "0x27",
+          "0x3F"
+        ]
+      },
+      "documentation_paths": [
+        "01_Basic_Projects/06_LCD_Display_16x2/06_LCD_Display_16x2.pdf"
+      ],
+      "notes": "Possible I2C addresses are 0x27 or 0x3F; actual unit address is unconfirmed. Use an I2C scanner if necessary."
+    },
+    {
+      "component_id": "C004",
+      "name": "Full-size breadboard",
+      "category": "prototyping",
+      "model": "MB102",
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C005",
+      "name": "Ultrasonic sensor",
+      "category": "sensor",
+      "model": "HC-SR04",
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [
+        "01_Basic_Projects/15_Ultrasonic_Distance_Meter/15_Ultrasonic_Distance_Meter.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C006",
+      "name": "Temperature and humidity sensor",
+      "category": "sensor",
+      "model": "DHT11",
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [
+        "01_Basic_Projects/09_Temperature_Humidity_Measure/09_Temperature_Humidity_Measure.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C007",
+      "name": "Flame sensor module",
+      "category": "sensor",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [
+        "01_Basic_Projects/11_Fire_Detector/11_Fire_Detector.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C008",
+      "name": "Light sensor (LDR)",
+      "category": "sensor",
+      "model": null,
+      "included": true,
+      "quantity": 2,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [
+        "01_Basic_Projects/10_Light_Meter/10_Light_Meter.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C009",
+      "name": "Vibration sensor / tilt switch",
+      "category": "sensor",
+      "model": "SW-520D",
+      "included": true,
+      "quantity": 2,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [
+        "01_Basic_Projects/16_Vibration_Detector/16_Vibration_Detector.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C010",
+      "name": "Joystick module",
+      "category": "input",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [
+        "01_Basic_Projects/18_Joystick_Module/18_Joystick_Module.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C011",
+      "name": "IR receiver",
+      "category": "sensor",
+      "model": "VS1838B",
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [
+        "01_Basic_Projects/14_IR_Remote_Read/14_IR_Remote_Read.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C012",
+      "name": "IR remote",
+      "category": "input",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "battery_type": "CR2032",
+        "battery_voltage_v": 3,
+        "battery_included": false
+      },
+      "documentation_paths": [
+        "01_Basic_Projects/14_IR_Remote_Read/14_IR_Remote_Read.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C013",
+      "name": "Mini breadboard",
+      "category": "prototyping",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C014",
+      "name": "Push button with caps",
+      "category": "input",
+      "model": null,
+      "included": true,
+      "quantity": 4,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [
+        "01_Basic_Projects/02_Button_Controlled_LED/02_Button_Controlled_LED.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C015",
+      "name": "40-pin header",
+      "category": "prototyping",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "pin_count": 40
+      },
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C016",
+      "name": "PCB",
+      "category": "prototyping",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "dimensions_cm": [
+          2,
+          8
+        ]
+      },
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C017",
+      "name": "4-digit display",
+      "category": "display",
+      "model": "TM1637",
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "digits": 4
+      },
+      "documentation_paths": [
+        "01_Basic_Projects/17_4Digit_Display/17_4Digit_Display.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C018",
+      "name": "Stepper motor",
+      "category": "motor",
+      "model": "28BYJ-48",
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "rated_voltage_v": 5
+      },
+      "documentation_paths": [
+        "01_Basic_Projects/12_Stepper_Motor/12_Stepper_Motor.pdf"
+      ],
+      "notes": "Use compatible driver; verify motor supply rating before powering."
+    },
+    {
+      "component_id": "C019",
+      "name": "Stepper motor driver",
+      "category": "driver",
+      "model": "ULN2003",
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [
+        "01_Basic_Projects/12_Stepper_Motor/12_Stepper_Motor.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C020",
+      "name": "RGB LED",
+      "category": "led",
+      "model": null,
+      "included": true,
+      "quantity": 2,
+      "unit": "pieces",
+      "specifications": {
+        "pin_count": 4,
+        "type": "common cathode"
+      },
+      "documentation_paths": [
+        "01_Basic_Projects/08_RGB_LED/08_RGB_LED.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C021",
+      "name": "1-digit 7-segment display",
+      "category": "display",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "digits": 1,
+        "type": "common cathode"
+      },
+      "documentation_paths": [
+        "01_Basic_Projects/07_Single_Digit_7Segment_Display/07_Single_Digit_7Segment_Display.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C022",
+      "name": "Red, green and blue LEDs",
+      "category": "led",
+      "model": null,
+      "included": true,
+      "quantity": 15,
+      "unit": "pieces",
+      "specifications": {
+        "colors": [
+          "red",
+          "green",
+          "blue"
+        ],
+        "quantity_by_color": {
+          "red": 5,
+          "green": 5,
+          "blue": 5
+        }
+      },
+      "documentation_paths": [
+        "01_Basic_Projects/01_Led_Blink_External/01_Led_Blink_External_doc.pdf"
+      ],
+      "notes": "15 total; 5 of each color."
+    },
+    {
+      "component_id": "C023",
+      "name": "Servo motor",
+      "category": "motor",
+      "model": "SG90",
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "rated_voltage_v": 5
+      },
+      "documentation_paths": [
+        "01_Basic_Projects/13_Servo_Motor/13_Servo_Motor.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C024",
+      "name": "10K Shaft Potentiometer",
+      "category": "input",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "resistance_ohm": 10000
+      },
+      "documentation_paths": [
+        "01_Basic_Projects/03_Read_Analog_Voltage/03_Read_Analog_Voltage.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C025",
+      "name": "Resistor",
+      "category": "passive",
+      "model": null,
+      "included": true,
+      "quantity": 5,
+      "unit": "pieces",
+      "specifications": {
+        "resistance_ohm": 220,
+        "power_rating_w": 0.25,
+        "tolerance_percent": 5
+      },
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C026",
+      "name": "Resistor",
+      "category": "passive",
+      "model": null,
+      "included": true,
+      "quantity": 5,
+      "unit": "pieces",
+      "specifications": {
+        "resistance_ohm": 330,
+        "power_rating_w": 0.25,
+        "tolerance_percent": 5
+      },
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C027",
+      "name": "Resistor",
+      "category": "passive",
+      "model": null,
+      "included": true,
+      "quantity": 5,
+      "unit": "pieces",
+      "specifications": {
+        "resistance_ohm": 1000,
+        "power_rating_w": 0.25,
+        "tolerance_percent": 5
+      },
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C028",
+      "name": "Resistor",
+      "category": "passive",
+      "model": null,
+      "included": true,
+      "quantity": 5,
+      "unit": "pieces",
+      "specifications": {
+        "resistance_ohm": 10000,
+        "power_rating_w": 0.25,
+        "tolerance_percent": 5
+      },
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C029",
+      "name": "Capacitor",
+      "category": "passive",
+      "model": null,
+      "included": true,
+      "quantity": 2,
+      "unit": "pieces",
+      "specifications": {
+        "capacitance_uf": 100,
+        "voltage_rating_v": 25
+      },
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C030",
+      "name": "Diode",
+      "category": "passive",
+      "model": "1N4007",
+      "included": true,
+      "quantity": 2,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C031",
+      "name": "Generic 9V battery connector",
+      "category": "power",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "battery_voltage_v": 9,
+        "battery_included": false,
+        "intended_connection": "Arduino UNO R4 Minima power jack"
+      },
+      "documentation_paths": [],
+      "notes": "Generic 9V battery connector. Battery not included. Follow standard power jack polarity and electrical safety guidance; never connect 9V directly to 5V or GPIO pins."
+    },
+    {
+      "component_id": "C032",
+      "name": "Active buzzer",
+      "category": "sound",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "rated_voltage_v": 5
+      },
+      "documentation_paths": [
+        "01_Basic_Projects/05_Button_Controlled_Active_Buzzer/05_Button_Controlled_Active_Buzzer.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C033",
+      "name": "Passive buzzer",
+      "category": "sound",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {
+        "rated_voltage_v": 5
+      },
+      "documentation_paths": [
+        "01_Basic_Projects/04_Passive_Buzzer_Sound/04_Passive_Buzzer_Sound.pdf"
+      ],
+      "notes": null
+    },
+    {
+      "component_id": "C034",
+      "name": "Flexible jumper wire",
+      "category": "wiring",
+      "model": null,
+      "included": true,
+      "quantity": 10,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C035",
+      "name": "Male-to-male jumper wire",
+      "category": "wiring",
+      "model": null,
+      "included": true,
+      "quantity": 10,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C036",
+      "name": "Male-to-female jumper wire",
+      "category": "wiring",
+      "model": null,
+      "included": true,
+      "quantity": 10,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C037",
+      "name": "Female-to-female jumper wire",
+      "category": "wiring",
+      "model": null,
+      "included": true,
+      "quantity": 10,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C038",
+      "name": "Plastic storage box",
+      "category": "storage",
+      "model": null,
+      "included": true,
+      "quantity": 6,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [],
+      "notes": null
+    },
+    {
+      "component_id": "C039",
+      "name": "Resistor color card",
+      "category": "learning_accessory",
+      "model": null,
+      "included": true,
+      "quantity": 1,
+      "unit": "pieces",
+      "specifications": {},
+      "documentation_paths": [],
+      "notes": null
+    }
+  ],
+  "learning_resources": [
+    {
+      "name": "AYNOP Unobot",
+      "type": "AI assistant",
+      "included_in_product_materials": true,
+      "access_requirements": {
+        "policy_reference": "product_info.json#/assistant/access_policy"
+      }
+    },
+    {
+      "name": "Basic Electronics Course",
+      "type": "course",
+      "included_in_product_materials": true,
+      "url": "https://youtube.com/playlist?list=PL7987F30C41A9ADCB"
+    }
+  ],
+  "excluded_accessories": [
+    {
+      "name": "CR2032 3V battery for IR remote",
+      "included": false,
+      "documentation_path": "01_Basic_Projects/14_IR_Remote_Read/14_IR_Remote_Read.pdf"
+    },
+    {
+      "name": "9V battery",
+      "included": false,
+      "related_component_id": "C031"
+    }
+  ],
+  "product_version": "1.0.0"
+}
