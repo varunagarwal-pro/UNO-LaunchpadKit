@@ -86,3 +86,8 @@ This product includes the original **Arduino UNO R4 Minima (EK version)** board,
 authorized distributor.  
 This kit is independently developed and sold by AYNOP and is not affiliated with or endorsed by
 Arduino SA.
+
+## Developers & Co-Developers
+
+- **Developer:** Varun Agarwal ([@varunagarwal-pro](https://github.com/varunagarwal-pro))
+- **Co-Developers:** Gemini, Claude, GitHub Copilot
